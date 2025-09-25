@@ -1,0 +1,426 @@
+{
+  "adam-sycl": [
+    "(?:Average kernel execution time )([0-9.+-e]+)",
+    [
+      "10000", "200", "100"
+    ]
+  ],
+
+  "all-pairs-distance-sycl": [
+    "(?:Average kernel execution time \\(w/o shared memory\\): )([0-9.+-e]+)",
+    [
+      "100"
+    ]
+  ],
+
+  "asmooth-sycl": [
+    "(?:Average filtering time )([0-9.+-e]+)(?: \\(s\\))",
+    [
+      "12800",
+      "8",
+      "5",
+      "20"
+    ]
+  ],
+
+  "asta-sycl": [
+    "(?:Average kernel execution time )([0-9.+-e]+)(?: \\(s\\))"
+  ],
+
+  "bezier-surface-sycl": [
+    "(?:kernel execution time: )([0-9.+-e]+)(?: ms)",
+    [
+      "-n",
+      "8192"
+    ]
+  ],
+
+  "bilateral-sycl": [
+    "(?:Average kernel execution time \\([1-9]x[1-9]\\) )([0-9.]+)",
+    [
+      "1000",
+      "1000",
+      "1",
+      "5",
+      "100"
+    ]
+  ],
+
+  "boxfilter-sycl": [
+    "(?:device execution time )([0-9.]+)",
+    [ "../boxfilter-sycl/data/lenaRGB.ppm", "100" ]
+  ],
+
+  "bitonic-sort-sycl": [
+    "(?:Total execution time )([0-9.]+)",
+    [
+      "22", "1"
+    ]
+  ],
+
+  "burger-sycl": [
+    "(?:Total kernel execution time )([0-9.+-e]+)(?: \\(s\\))",
+    [
+      "4096",
+      "4096"
+    ]
+  ],
+
+  "ced-sycl": [
+    "(?:Total time )([0-9.]+)",
+    [
+      "-a", "0"
+    ]
+  ],
+
+  "chemv-sycl": [
+    "(?:execution time of chemv kernels: )([0-9.]+)",
+    []
+  ],
+
+  "compute-score-sycl": [
+    "(?:Kernel Time = )([0-9.+-e]+)(?: ms)"
+  ],
+
+  "crossEntropy-sycl": [
+    "(?:Average GPU kernel time \\(ms\\) : )([0-9.]+)",
+    [
+      "100"
+    ]
+  ],
+
+  "eigenvalue-sycl": [
+    "(?:Average kernel execution time )([0-9.+-e]+)(?: \\(s\\))",
+    [
+      "2048",
+      "400"
+    ]
+  ],
+
+  "entropy-sycl": [
+    "(?:execution time )([0-9.+-e]+)(?: \\(s\\))",
+    [
+      "8192", "8192", "100"
+    ]
+  ],
+
+  "f16max-sycl": [
+    "(?:execution time )([0-9.+-e]+)(?: \\(us\\))",
+    [
+      "100"
+    ]
+  ],
+
+  "fft-sycl": [
+    "(?:Average kernel execution time )([0-9.+-e]+)(?: \\(s\\))",
+    [
+      "3",
+      "10"
+    ]
+  ],
+
+  "floydwarshall-sycl": [
+    "(?:Average kernel execution time )([0-9.+-e]+)(?: \\(s\\))",
+    [
+      "1024", "100", "16"
+    ]
+  ],
+
+  "gaussian-sycl": [
+    "(?:Device offloading time )([0-9.+-e]+)(?: \\(us\\))",
+    [
+      "-s",
+      "4096",
+      "-t", "-q"
+    ]
+  ],
+
+  "goulash-sycl": [
+    "(?:total kernel time )([0-9.+-e]+)",
+    [
+      "101", "5"
+    ]
+  ],
+
+  "haccmk-sycl": [
+    "(?:Average kernel execution time )([0-9.+-e]+)(?: \\(s\\))",
+    [
+      "1000"
+    ]
+  ],
+
+  "hausdorff-sycl": [
+    "(?:Average execution time of kernels: )([0-9.+-e]+)(?: \\(ms\\))",
+    [
+      "100000", "100000", "100"
+    ]
+  ],
+
+  "histogram-sycl": [
+    "(?:Avg time )([0-9.+-e]+)(?: us )",
+    [
+      "--width=4096",
+      "--height=4096",
+      "--i=255"
+    ]
+  ],
+
+  "hogbom-sycl": [
+    "(?:Time )([0-9.+-e]+)(?: \\(s\\))",
+    [
+      "../hogbom-cuda/data/dirty_4096.img",
+      "../hogbom-cuda/data/psf_4096.img",
+      "100"
+    ]
+  ],
+
+  "hwt1d-sycl": [
+    "(?:device offload time )([0-9.+-e]+)(?: \\(s\\))",
+    [
+      "8388608", "100"
+    ]
+  ],
+
+  "jenkins-hash-sycl": [
+    "(?:Average kernel execution time : )([0-9.+-e]+)(?: \\(s\\))",
+    [
+      "256", "16777216", "100"
+    ]
+  ],
+
+  "layout-sycl": [
+    "(?:Average kernel execution time \\(AoS\\): )([0-9.+-e]+)(?: \\(us\\))",
+    [
+      "1000"
+    ]
+  ],
+
+  "lfib4-sycl": [
+    "(?:device time = )([0-9.+-e]+)",
+    [
+      "200000000"
+    ]
+  ],
+
+  "lud-sycl": [
+    "(?:Total kernel execution time : )([0-9.]+)",
+    ["-s", "4096", "-v"],
+    "run"
+  ],
+
+  "mandelbrot-sycl": [
+    "(?:Average kernel execution time: )([0-9.+-e]+)(?: ms)",
+    [
+      "1000"
+    ]
+  ],
+
+  "maxpool3d-sycl": [
+    "(?:Average kernel execution time: )([0-9.+-e]+)(?: \\(s\\))",
+    [
+      "2048", "2048", "96", "100"
+    ]
+  ],
+
+  "miniFE-sycl": [
+    "(?:Time per iteration )([0-9.+-e]+)(?: \\(us\\))",
+    [
+      "-nx", "128", "-ny", "128", "-nz", "128"
+    ]
+  ],
+
+  "minisweep-sycl": [
+    "(?:kernel time: )([0-9.+-e]+)(?: \\(s\\))",
+    [
+      "--ncell_x", "8", "--ncell_y", "8", "--ncell_z", "8", "--niterations", "100"
+    ]
+  ],
+
+  "minkowski-sycl": [
+    "(?:Average kernel execution time: )([0-9.+-e]+)(?: \\(s\\))",
+    [ "100" ]
+  ],
+
+  "minmax-sycl": [
+    "(?:Average execution time of onedpl:min_max\\(\\): )([0-9.]+)",
+    ["8192", "100"]
+  ],
+
+  "mrc-sycl": [
+    "(?:Average execution time of MRC kernel: )([0-9.]+)",
+    ["8192", "100"]
+  ],
+
+  "mr-sycl": [
+    "(?:Total kernel execution time \\(mr32_efficent\\): )([0-9.]+)"
+  ],
+
+  "murmurhash3-sycl": [
+    "(?:Average kernel execution time )([0-9.+-e]+)(?: \\(s\\))",
+    [
+      "100000",
+      "20"
+    ]
+  ],
+
+  "nlll-sycl": [
+    "(?:nll loss forward reduce 2D kernel: )([0-9.+-e]+)(?: \\(us\\))",
+    [
+      "2048", "640", "512", "40"
+    ]
+  ],
+
+  "nonzero-sycl": [
+    "(?:Average time for sum reduction: )([0-9.+-e]+)(?: \\(us\\))",
+    [
+      "2048", "2048", "100"
+    ]
+  ],
+
+  "nw-sycl": [
+    "(?:Total kernel execution time: )([0-9.]+)",
+    ["16384", "24"]
+  ],
+
+  "overlay-sycl": [
+    "(?:Total kernel execution time: )([0-9.]+)",
+    ["640", "480"]
+  ],
+
+  "p2p-sycl": [
+    "(?:Total kernel execution time: )([0-9.]+)",
+    ["100"]
+  ],
+
+  "pad-sycl": [
+    "(?:Total padding execution time for [0-9]+ iterations: )([0-9.]+)",
+    ["-a", "0.1"]
+  ],
+
+  "perplexity-sycl": [
+    "(?:Average kernel execution time: )([0-9.+-e]+)(?: \\(s\\))",
+    ["10000", "50", "100"]
+  ],
+
+  "pool-sycl": [
+    "(?:Average kernel execution time: )([0-9.+-e]+)(?: \\(s\\))",
+    ["128", "48", "224", "224", "54", "54", "100" ]
+  ],
+
+  "present-sycl": [
+    "(?:Average kernel execution time: )([0-9.+-e]+)(?: \\(us\\))",
+    ["100000", "100"]
+  ],
+
+  "quicksort-sycl": [
+    "(?:Time to GPU sort: )([0-9.]+)",
+    ["10", "2048", "2048"]
+  ],
+
+  "rsbench-sycl": [
+    "(?:Runtime:\\s+)([0-9+-.e]+)",
+    ["-s", "large", "-m", "event"]
+  ],
+
+  "rtm8-sycl": [
+    "(?:kernel execution time = )([0-9.]+)",
+    ["100"]
+  ],
+
+  "scan2-sycl": [
+    "(?:Average execution time of scan kernels: )([0-9.+-e]+)(?: \\(us\\))",
+    ["1000","33554432","256"]
+  ],
+
+  "scan3-sycl": [
+    "(?:Average execution time of oneDPL exclusive scan: )([0-9.+-e]+)(?: \\(us\\))",
+    ["1000","33554432"]
+  ],
+
+  "sc-sycl": [
+    "(?:Total stream compaction time for [0-9]+ iterations: )([0-9.]+)",
+    ["-a", "0.1"]
+  ],
+
+  "snake-sycl": [
+    "(?:Average kernel time \\(us\\): )([0-9.+-e]+)",
+    ["100", "../snake-cuda/Datasets/ERR240727_1_E2_30000Pairs.txt", "30000", "100"]
+  ],
+
+  "sortKV-sycl": [
+    "(?:Average sort time )([0-9.]+)",
+    ["1000000", "100"]
+  ],
+
+  "sssp-sycl": [
+    "(?:Kernel on Device time \\(ms\\): )([0-9.]+)",
+    ["-g", "120", "-t", "1", "-w", "10", "-r", "100" ]
+  ],
+
+  "stddev-sycl": [
+    "(?:Average execution time of stddev kernels: )([0-9.]+)",
+    ["64000", "15360", "100"]
+  ],
+
+  "stencil1d-sycl": [
+    "(?:Average kernel execution time: )([0-9.+-e]+)(?: \\(s\\))",
+    ["134217728", "100"]
+  ],
+
+  "svd3x3-sycl": [
+    "(?:Average kernel execution time: )([0-9.+-e]+)(?: \\(us\\))",
+    ["../svd3x3-cuda/Dataset_1M.txt", "100"]
+  ],
+
+  "swish-sycl": [
+    "(?:Average execution time of Swish kernel: )([0-9.]+)",
+    ["10000000", "100"]
+  ],
+
+  "tensorAccessor-sycl": [
+    "(?:Average execution time of raw_accessor_kernel: )([0-9.]+)",
+    ["8192", "8192", "100"]
+  ],
+
+  "tensorT-sycl": [
+    "(?:Average kernel execution time: )([0-9.+-e]+)(?: \\(ms\\))",
+    ["100"]
+  ],
+
+  "tqs-sycl": [
+    "(?:Total task execution time for [0-9]+ iterations: )([0-9.]+)",
+    ["-f", "../tqs-cuda/input/patternsNP100NB512FB25.txt"]
+  ],
+
+  "tsa-sycl": [
+    "(?:Average kernel execution time: )([0-9.+-e]+)(?: \\(us\\))",
+    ["1024", "1024", "100"]
+  ],
+
+  "urng-sycl": [
+    "(?:Average kernel execution time: )([0-9.+-e]+)(?: \\(us\\))",
+    ["../urng-sycl/URNG_Input.bmp", "16", "16", "100"]
+  ],
+
+  "vanGenuchten-sycl": [
+    "(?:Average kernel execution time: )([0-9.+-e]+)(?: \\(s\\))",
+    [
+      "256",
+      "256",
+      "256",
+      "100"
+    ]
+  ],
+
+  "wordcount-sycl": [
+    "(?:Total kernel execution time: )([0-9.]+)",
+    ["100"]
+  ],
+
+  "wyllie-sycl": [
+    "(?:Average kernel execution time: )([0-9.+-e]+)(?: \\(ms\\))",
+    ["8000000", "1", "100"]
+  ]
+
+
+}

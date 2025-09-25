@@ -22,6 +22,7 @@ class Benchmark:
                 self.MAKE_ARGS.append('HIP=no')
                 self.MAKE_ARGS.append('CC=icpx')
                 self.MAKE_ARGS.append('CXX=icpx')
+                self.MAKE_ARGS.append('GPU=no')
         elif name.endswith('cuda'):
             self.MAKE_ARGS = ['CUDA_ARCH=sm_{}'.format(args.nvidia_sm)]
         elif name.endswith('hip'):
@@ -154,7 +155,8 @@ def main():
     if args.bench_data:
         bench_data = args.bench_data
     else:
-        bench_data = os.path.join(script_dir, 'benchmarks', 'subset.json')
+        bench_data = os.path.join(script_dir, 'benchmarks', 'subset-TN.json')
+        #bench_data = os.path.join(script_dir, 'benchmarks', 'subset_TN_SYCL_SUCC.json')
 
     with open(bench_data) as f:
         benchmarks = json.load(f)
@@ -163,7 +165,7 @@ def main():
     if args.bench_fails:
         bench_fails = os.path.abspath(args.bench_fails)
     else:
-        bench_fails = os.path.join(script_dir, 'benchmarks', 'subset-fails.txt')
+        bench_fails = os.path.join(script_dir, 'benchmarks', 'subset-fails-TN.txt')
 
     with open(bench_fails) as f:
         fails = f.read().splitlines()
